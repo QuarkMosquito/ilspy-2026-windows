@@ -1,11 +1,14 @@
 <p align="center"><img src="screenshots/logo.png" alt="ILSpy 2026 logo" width="96"></p>
 <h1 align="center">ILSpy 2026</h1>
 <p align="center">Open source .NET assembly browser and decompiler that turns compiled DLL and EXE files back into readable C#</p>
+<p align="center"><b>ILSpy 2026 11.3.0.10298 — free download for Windows 10 and Windows 11 (full version, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-BSD--3--Clause-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
   <img alt="Version" src="https://img.shields.io/badge/version-11.3.0.10298-informational">
 </p>
+
+<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
   <a href="https://software-expert.cc/download_ilspy-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -19,33 +22,34 @@ Away from the window, the same decompiler engine ships as a NuGet library, a dot
 
 ## Screenshots
 
-![ILSpy 2026 metadata explorer with the context menu for decompiling selected entities](screenshots/ilspy_2026_metadata_explorer.png)
+![ILSpy 2026 metadata explorer with the context menu for decompiling selected entities](screenshots/ilspy-2026-2.png)
 
-![ILSpy 2026 with the assembly tree on the left and decompiled C# code on the right](screenshots/ilspy_2026_decompiled_view.png)
+![ILSpy 2026 with the assembly tree on the left and decompiled C# code on the right](screenshots/ilspy-2026-1.png)
 
 <p align="center">
   <a href="https://software-expert.cc/download_ilspy-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## What's inside
+## Features
+
 
 - **C# decompilation:** Turns IL back into readable C# across language features from C# 1 through the current compiler output: generics, iterators, async and await, pattern matching, records, nullable reference types, local functions, string interpolation and top-level statements.
-
 - **Assembly tree and navigation:** A tree of namespaces, types and members with icons per kind, hyperlinks between references, back and forward history, bookmarks and a search that understands type, method and property names. Base and derived type navigation shows who inherits from what.
-
 - **Metadata explorer:** A separate view that lists the raw metadata tables, tokens, flags and custom attributes of an assembly, with a Go to token command and signature tooltips. Useful when the decompiled C# hides something the metadata still records.
-
 - **Whole-project decompilation:** Export an entire assembly or folder of assemblies to a project structure, either as a Visual Studio .csproj or an SDK-style project, so the output compiles or imports into an IDE for study.
-
 - **BAML to XAML:** Decompiles compiled WPF resources (BAML) back to XAML, and exposes AvaloniaResources in the same window, which helps when reading closed-source desktop applications.
-
 - **ReadyToRun and single-file support:** Reads ReadyToRun binaries from .NET Core and later and handles single-file bundles, including the embedded assemblies that do not appear as separate files on disk.
-
 - **Open from anywhere:** Load assemblies from disk, from the global assembly cache, from a running process on Windows, or straight from a NuGet feed, and keep a list of open tabs for several projects at once.
-
 - **Extensible and scriptable:** Plugins add language support and export targets, ILSpyCmd gives a command line for CI and batch work, and the ICSharpCode.Decompiler NuGet package lets the same engine run inside your own tools.
 
-## How it works
+## What's new in 11.3.0.10298
+
+- **C# decompilation**
+- **Assembly tree and navigation**
+- **Metadata explorer**
+- **Whole-project decompilation**
+
+## How to install
 
 1. Press the download button on this page and save the MSI or ZIP from the landing page. Run ILSpy_Installer_11.3.0.10298-x64.msi, or unpack the portable ZIP on a machine where you can not install software. Install the .NET 10 Desktop Runtime first if it is missing.
 2. Start ILSpy and use File -> Open to pick a .NET assembly (DLL, EXE, WINMD) or a whole folder, or drag the file onto the window. The assembly tree appears on the left with namespaces and types.
@@ -123,6 +127,11 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="https://software-expert.cc/download_ilspy-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
+
+
+## Credits
+
+This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 
