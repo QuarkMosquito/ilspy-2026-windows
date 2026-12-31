@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_ilspy-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_ilspy-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ILSpy 2026 is the 11.3 release of the open source .NET assembly browser and decompiler from the ICSharpCode team, published on 12 December 2026. Point it at a managed DLL, an EXE or a NuGet package and it rebuilds the C# source: classes, methods, properties, attributes, async state machines and the generated code the compiler left behind. The desktop interface runs on Windows 10 and 11, and the same window now ships for Linux and macOS as well, built on Avalonia.
@@ -27,7 +27,7 @@ Away from the window, the same decompiler engine ships as a NuGet library, a dot
 ![ILSpy 2026 with the assembly tree on the left and decompiled C# code on the right](screenshots/ilspy-2026-1.png)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_ilspy-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_ilspy-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -125,7 +125,7 @@ Use the download button on this page. It leads to the ILSpy 2026 11.3 guide for 
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_ilspy-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_ilspy-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 
